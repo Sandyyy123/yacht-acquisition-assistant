@@ -1,0 +1,8 @@
+# Core demo runs on the Python standard library only.
+# The following are used by the full assistant (optional for the demo):
+pymupdf>=1.23      # marine survey PDF parsing
+playwright>=1.40   # sold-comp gathering (BoatWizard/SoldBoats, authorized)
+chromadb>=0.4      # vector store for the RAG knowledge base
+openai>=1.0        # GPT integration
+anthropic>=0.40    # Claude integration
+google-api-python-client>=2.0   # Gmail + Google Drive
